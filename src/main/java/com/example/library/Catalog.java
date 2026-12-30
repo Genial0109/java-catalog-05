@@ -12,13 +12,13 @@ public class Catalog {
 
     /** Books by this author, ignoring upper and lower case. */
     public List<Book> byAuthor(String author) {
-        List<Book> found = new ArrayList<>();
+        List<Book> matches = new ArrayList<>();
         for (Book book : books) {
             if (book.author().equals(author)) {
-                found.add(book);
+                matches.add(book);
             }
         }
-        return found;
+        return matches;
     }
 
     public int count() {
